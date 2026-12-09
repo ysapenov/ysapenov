@@ -57,14 +57,14 @@ One retail test set, three agents, one evaluation harness. It compares a **Micro
 | [PowerBI](https://github.com/ysapenov/PowerBI) | 5+ years of Power BI work: report portfolios, DAX measures and Power Query (M) scripts |
 | [dbt](https://github.com/ysapenov/dbt) | dbt models, tests and documentation |
 | [SQL](https://github.com/ysapenov/SQL) | Analytical SQL: CTEs, window functions and performance patterns |
-| [Snowflake](https://github.com/ysapenov/Snowflake) | SnowPro Core prep: hands-on lab covering loading, ELT, Time Travel and Snowpipe |
-| [Python](https://github.com/ysapenov/Python) | Research scripts behind mmPISA-bench: scraping, alignment and LLM eval runs |
+| [Snowflake](https://github.com/ysapenov/Snowflake) | End-to-end retail warehouse (RBAC, Snowpipe, Streams/Tasks, Dynamic Tables, Snowpark, masking) and a credit-cost toolkit |
+| [Python](https://github.com/ysapenov/Python) | LightGBM demand forecasting (27.5% vs 36.6% WAPE over naive), `dqcheck` data-quality CLI, and the mmPISA research code |
 
 ## 🛠️ Tech stack
 
 **BI & analytics:** Power BI · DAX · Power Query (M) · Microsoft Fabric<br/>
 **Data engineering:** SQL · dbt · Snowflake · Azure Data Factory<br/>
-**AI & ML:** Python · LLM evaluation · Claude & OpenAI APIs · Gemini API · MCP · agents<br/>
+**AI & ML:** Python · LightGBM forecasting · LLM evaluation · Claude & OpenAI APIs · Gemini API · MCP · agents<br/>
 **Engineering:** Git · Docker · pytest · GitHub Actions
 
 ---
