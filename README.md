@@ -63,10 +63,10 @@ One retail test set, three agents, one evaluation harness. It compares a **Micro
 ## 🛠️ Tech stack
 
 **BI & analytics:** Power BI · DAX · Power Query (M) · Microsoft Fabric<br/>
-**Data engineering:** SQL · dbt · Snowflake · DuckDB · Azure Data Factory<br/>
+**Data engineering:** SQL · dbt · Snowflake · Azure Data Factory<br/>
 **AI & ML:** Python · LLM evaluation · Claude & OpenAI APIs · Gemini API · MCP · agents<br/>
 **Engineering:** Git · Docker · pytest · GitHub Actions
 
 ---
 
-<p align="center">💡 Open to Analytics Engineer, Data Engineer, AI Engineer and Power BI roles. Happy to talk data, BI or LLM evaluation.</p>
+<p align="center">💡 Open to Analytics Engineer and AI Engineer roles. Happy to talk data, BI or LLM evaluation.</p>
