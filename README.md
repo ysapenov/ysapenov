@@ -2,7 +2,7 @@
 <h3 align="center">Analytics Engineer · AI Engineer · Power BI Developer</h3>
 <p align="center">
 I build data products end to end: warehouse models, BI reports, and LLM-powered agents and evaluations.<br/>
-From Kazakhstan  🇰🇿 , based in the USA 🇺🇸.
+From Kazakhstan <img src="https://flagcdn.com/24x18/kz.png" width="24" height="18" alt="Kazakhstan flag" />, based in the USA <img src="https://flagcdn.com/24x18/us.png" width="24" height="18" alt="US flag" />.
 </p>
 
 <p align="center">
