@@ -8,9 +8,7 @@ From Kazakhstan 🇰🇿, based in the USA 🇺🇸.
 <p align="center">
   <a href="https://linkedin.com/in/ysapenov"><img src="https://img.shields.io/badge/LinkedIn-ysapenov-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://scholar.google.com/citations?user=kJmAVTUAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://arxiv.org/abs/2606.07069"><img src="https://img.shields.io/badge/arXiv-2606.07069-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv paper"/></a>
   <a href="mailto:ysapenov@gmail.com"><img src="https://img.shields.io/badge/Email-ysapenov%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/SnowPro-Core_Certified-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="SnowPro Core Certified"/>
 </p>
 
 ---
