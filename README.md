@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Yera 👋</h1>
-<h3 align="center">Analytics Engineer · Data & AI Engineer · Power BI Developer</h3>
+<h3 align="center">Analytics Engineer · AI Engineer · Power BI Developer</h3>
 <p align="center">
 I build data products end to end: warehouse models, BI reports, and LLM-powered agents and evaluations.<br/>
-From Kazakhstan 🇰🇿, based in the USA 🇺🇸.
+From Kazakhstan  🇰🇿 , based in the USA 🇺🇸.
 </p>
 
 <p align="center">
