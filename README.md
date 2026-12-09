@@ -64,7 +64,7 @@ One retail test set, three agents, one evaluation harness. It compares a **Micro
 
 **BI & analytics:** Power BI · DAX · Power Query (M) · Microsoft Fabric<br/>
 **Data engineering:** SQL · dbt · MetricFlow · Snowflake · Azure Data Factory<br/>
-**AI & ML:** Python · LightGBM forecasting · LLM evaluation · Claude & OpenAI APIs · Gemini API · MCP · agents<br/>
+**AI & ML:** Python · LLM evaluation · Claude & OpenAI APIs · Gemini API · MCP · agents<br/>
 **Engineering:** Git · Docker · pytest · GitHub Actions
 
 ---
